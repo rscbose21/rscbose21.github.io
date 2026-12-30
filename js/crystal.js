@@ -210,6 +210,6 @@ function start(cv){
   return true;
 }
 const cv=document.getElementById('crystal');
-const fig=cv&&cv.closest('.crystal'), still=()=>{ fig.classList.add('still'); fig.classList.remove('live'); };
+const fig=cv&&cv.closest('.crystal'), still=()=>{ fig.classList.add('still'); fig.classList.remove('live'); cv.tabIndex=-1; cv.setAttribute('aria-label','A bismuth crystal with stepped square faces, coloured gold, violet and blue by its thin oxide layer.'); };
 if(cv){ try{ if(!start(cv)) still(); }catch(e){ still(); console.warn('Crystal view unavailable:', e.message); } }
 }
